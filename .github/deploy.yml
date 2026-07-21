@@ -1,4 +1,4 @@
-name: CI/CD - build, push e deployy
+name: CI/CD - build, push e deploy
 
 on:
   push:
